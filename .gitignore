@@ -1,0 +1,25 @@
+# 编辑器 / 系统
+.DS_Store
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 凭证 / token 缓存（绝不上传）
+.baidu_ocr_token.json
+*.env
+.env
+.env.*
+
+# 运行时缓存
+.baidu_ocr_throttle/
+
+# 测试中间产物
+_cmp*/
+_batch_test/
+*.output
